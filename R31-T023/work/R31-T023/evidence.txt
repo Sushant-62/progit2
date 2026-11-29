@@ -1,0 +1,27 @@
+R31-T023 evidence
+Tools: git git version 2.43.0 | python 3.12.3
+Inputs: repo with commits A,B,C; topic at B; HEAD=topic; origin = local bare repo via file://
+
+worktree 'one' (topic)
+  expected: ''
+  actual:   ''
+
+main 'one'
+  expected: 'main:todo.txt:1:one'
+  actual:   'main:todo.txt:1:one'
+
+origin/main 'one'
+  expected: 'origin/main:todo.txt:1:one'
+  actual:   'origin/main:todo.txt:1:one'
+
+worktree 'beta' (topic)
+  expected: 'notes.txt:2:beta'
+  actual:   'notes.txt:2:beta'
+
+commits  A=0bf0b136480de7ec334dd36a6cba28baaed40d3b
+         B=397383048fb21f183296a210342b684ef05e49bd
+         C=ec6264aba65ecb661f714300ec03f996edc9a79e
+
+refs unchanged: refs/heads/main, refs/heads/topic, refs/remotes/origin/main
+
+RESULT: PASS
