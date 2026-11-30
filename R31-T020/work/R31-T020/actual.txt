@@ -1,0 +1,6 @@
+A = 7210efc52576dc1ffb498ea981882656b17d92f5
+B = 03636777abdc90085ec056c6a48d3e385c5a780c
+C = aa2a12513906aa6c5fd490a9aed6e810a2792451
+git version: git version 2.43.0
+python: 3.12.3
+OK: all assertions passed

@@ -1,0 +1,6 @@
+Expected (hashes are generated dynamically, so they differ each run):
+- remote refs/heads/main  == C ; refs/heads/topic == B
+- local refs/remotes/org/main == C ; refs/remotes/org/topic == B
+- local main == C, topic == B, HEAD -> main, index and worktree unchanged (clean)
+- history A <- B <- C, author Course Student <student@example.invalid>
+- 3 commits reachable in the bare remote
