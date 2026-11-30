@@ -1,0 +1,51 @@
+{
+  "inputs": {
+    "commits": [
+      "A notes.txt=alpha",
+      "B append beta",
+      "C todo.txt=one"
+    ],
+    "branches": {
+      "main": "C",
+      "topic": "B"
+    },
+    "current_branch": "topic",
+    "remote": "bare repo via file:// URL, only main pushed"
+  },
+  "expected_vs_actual": {
+    "git grep -n one": {
+      "expected": "",
+      "actual": ""
+    },
+    "git grep -n one main": {
+      "expected": "main:todo.txt:1:one",
+      "actual": "main:todo.txt:1:one"
+    },
+    "git grep -n one origin/main": {
+      "expected": "origin/main:todo.txt:1:one",
+      "actual": "origin/main:todo.txt:1:one"
+    },
+    "git grep -n beta topic": {
+      "expected": "topic:notes.txt:2:beta",
+      "actual": "topic:notes.txt:2:beta"
+    },
+    "git grep -n beta": {
+      "expected": "notes.txt:2:beta",
+      "actual": "notes.txt:2:beta"
+    },
+    "git grep -n one topic": {
+      "expected": "",
+      "actual": ""
+    }
+  },
+  "object_ids_captured": {
+    "A": "7902bb7b579fc962ca8ecdee33c16f4a707e6bd9",
+    "B": "2a0fa9c834ed1c0dcae0ffd9ea5cfc0318c049e6",
+    "C": "2c510a21501f57ce3ada0adbf3fbbddcb2141e78"
+  },
+  "tool_versions": {
+    "git": "git version 2.43.0",
+    "python": "3.12.3"
+  },
+  "result": "PASS"
+}
