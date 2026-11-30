@@ -1,0 +1,4 @@
+Repo: temporary, branch main, author Course Student <student@example.invalid>
+A: notes.txt "alpha\n" | B: append "beta\n" | C: todo.txt "one\n" | topic -> B
+Remote: second local bare repo, file:// URL, remote name "org"
+Operation: git push org main topic
