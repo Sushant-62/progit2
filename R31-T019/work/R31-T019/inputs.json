@@ -1,0 +1,14 @@
+{
+  "branch": "main",
+  "author": [
+    "Course Student",
+    "student@example.invalid"
+  ],
+  "commits": {
+    "A": "create notes.txt 'alpha\\n'",
+    "B": "append 'beta\\n'",
+    "C": "add todo.txt 'one\\n'"
+  },
+  "topic_at": "B",
+  "remote": "local bare repo via file://"
+}
