@@ -1,0 +1,16 @@
+{
+  "author": "Course Student <student@example.invalid>",
+  "commit_chain": true,
+  "commit_count_main": 3,
+  "current_branch": "main",
+  "global_user_name_present": false,
+  "local_user_name": "Course Student",
+  "notes_at_B": "alpha\nbeta",
+  "remote_has_topic_at_B": true,
+  "remote_url_is_file": true,
+  "staged": "",
+  "status_clean": true,
+  "todo_absent_at_topic": true,
+  "todo_at_C": "one",
+  "topic_is_B": true
+}
