@@ -1,7 +1,7 @@
 {
   "git_version": "git version 2.54.0 (Apple Git-157)",
   "python_version": "3.9.6",
-  "input": "A/B/C history; topic at B; stage draft.txt and create D on main",
+  "input": "A/B/C history; topic at B; stage todo.txt and create D on main",
   "expected": {
     "main_moves": true,
     "topic_stays_at_B": true,
